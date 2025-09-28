@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,7 @@ The React Compiler is not enabled on this template. To add it, see [this documen
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# Netflix_Clone_Website
+Netflix Clone (React + Firebase + TMDb API) A responsive Netflix clone with user authentication, dynamic movie listings, horizontal scrolling cards, and a profile dropdown menu. Built with React, Firebase Auth, Firestore, and TMDb API.
+>>>>>>> 5efd4a4e02344326006cad2df389214fe451e677
